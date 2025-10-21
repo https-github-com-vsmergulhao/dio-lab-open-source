@@ -746,3 +746,5 @@ ls
 cat id_ed25519.pub
 		ssh-ed25519 <chave> <email>  👉Retorno do arquivo
 ```
+
+### Configurações no git deve ser feitas para terem efeito
